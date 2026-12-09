@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f3ed">
+  <title>OpenBench — Build a PC your way</title>
+  <link rel="stylesheet" href="builder.css">
+</head>
+<body>
+  <header class="site-head wrap">
+    <a class="wordmark" href="#top"><span class="mark">o</span> openbench</a>
+    <nav><a href="#builder">Build your PC</a><a href="#presets">Build ideas</a></nav>
+    <span class="free"><i></i>Free to use</span>
+  </header>
+  <main id="top" class="wrap">
+    <section class="hero">
+      <div><div class="kicker">A PC builder for real people</div><h1>Make a PC<br><em>your way.</em></h1><p>Pick every part, see what it does, and shape the build around your budget. Your parts list stays right here on the page.</p><a class="button" href="#builder">Start building <span>↓</span></a></div>
+      <div class="hero-art" aria-hidden="true"><div class="art-grid"></div><div class="tower"><div class="tower-glass"><i></i><i></i><i></i></div><div class="tower-side"></div></div><span class="note note-a">YOUR PARTS<br><b>Your call.</b></span><span class="note note-b">NO PAYWALL<br><b>Just build.</b></span></div>
+    </section>
+
+    <section id="builder" class="builder-section">
+      <div class="section-top"><div><div class="kicker">Your turn</div><h2>Build your own PC</h2></div><p>Choose from 80+ component models.<br>Prices are planning estimates—edit them to match the listing you find.</p></div>
+      <div class="presets" aria-label="Quick-start builds"><button data-preset="starter">Starter PC</button><button data-preset="gaming">Gaming PC</button><button data-preset="creator">Creator PC</button></div>
+      <div class="builder-layout"><div id="parts" class="parts-list"></div><aside class="summary"><div class="kicker">Your build</div><h3>My PC</h3><div class="summary-caption">8 core components</div><div class="total"><span>Estimated total</span><strong id="total">$0</strong></div><div id="checks" class="checks"></div><div class="summary-label">PARTS IN YOUR BUILD</div><div id="recap" class="recap"></div><button id="copy" class="button button-light">Copy parts list</button><label class="budget">My budget <span>$</span><input type="number" id="budget" min="0" placeholder="optional"></label></aside></div>
+    </section>
+
+    <section id="presets" class="presets-section"><div class="kicker">Need a starting point?</div><h2>Three build ideas</h2><div class="idea-grid"><article><span>01 · STARTER</span><h3>Easy Start</h3><p>A practical first gaming PC with a clear upgrade path.</p></article><article><span>02 · ALL ROUNDER</span><h3>Frame Chaser</h3><p>High-refresh gaming, fast everyday work, and room to grow.</p></article><article><span>03 · CREATOR</span><h3>Render Beast</h3><p>More graphics and memory for demanding projects.</p></article></div></section>
+  </main>
+  <footer class="wrap"><span>OpenBench · Free PC planning</span><span>Prices change with stock and seller. Update estimates before buying.</span></footer>
+  <script src="builder.js"></script>
+</body>
+</html>
